@@ -46,14 +46,26 @@ Mallen fungerar likadant på **Windows** och **Mac**.
 1. Koppla in telefonen med USB och **tillåt USB-felsökning** på telefonen.
 2. **File → Build Profiles** → kontrollera att **Android** är aktiv (annars: **BTH → Byt plattform till Android**).
 3. Välj din telefon under *Run Device* och klicka **Build And Run**.
-4. Rikta kameran mot en plan yta som en vägg ellet ett bord, vänta tills pilen syns, och tryck på skärmen för att placera tittskåpet.
+4. Rikta kameran mot en plan yta som en vägg eller ett bord, vänta tills pilen syns, och tryck på skärmen för att placera tittskåpet.
 
-## 5. Lämna in
+## 5. Dela ditt tittskåp med någon annan
 
-1. Spara scenen.
-2. Menyn **BTH → Parent and export as package**.
-3. Skriv din BTH-akronym och klicka **Export package**.
-4. Välj var filen ska sparas. Du får en `.unitypackage`-fil (t.ex. `abcd12_dioramatemplate_20261124T1400.unitypackage`) – det är den du lämnar in.
+### Skicka ditt tittskåp
+
+1. Menyn **BTH → Dela mitt tittskåp...**
+2. Skriv ditt namn och klicka **Spara fil ...**. Välj var filen ska sparas (förslaget är Skrivbordet).
+3. Du får en fil som heter t.ex. `asa_oberg_tittskap_20261124-1400.unitypackage`. Skicka den till din kompis, t.ex. via Teams, mejl eller ett USB-minne.
+
+Allt som ligger under **Diorama** följer med: modeller, material, texturer, ljud, ljus och egna skript. Det gäller även saker från Asset Store. AR-systemet följer inte med, eftersom mottagaren redan har det.
+
+### Titta på någon annans tittskåp
+
+1. Ha ditt tittskåpsprojekt öppet i Unity och dubbelklicka på filen du fått. Du kan också välja **Assets → Import Package → Custom Package...**. Klicka **Import**.
+2. Tittskåpet hamnar i mappen **`Assets/DeladeTittskap/<namn>/`**. Markera prefaben där i *Project*-fönstret.
+3. Menyn **BTH → Visa valt tittskåp i scenen**. Kompisens tittskåp läggs in i scenen, och ditt eget **göms** (det tas inte bort).
+4. Testa på telefonen med **Build And Run** som vanligt.
+
+**Tillbaka till ditt eget tittskåp:** kryssa ur kompisens tittskåp i *Hierarchy* och kryssa i ditt eget **Diorama** igen. Appen kan bara visa ett tittskåp åt gången, så bara ett får vara ikryssat.
 
 ---
 
@@ -65,4 +77,7 @@ Mallen fungerar likadant på **Windows** och **Mac**.
 | Konstiga fel om sökvägar eller filer som saknas | Flytta projektet till en kort sökväg utan å/ä/ö/mellanslag och packa upp ZIP-filen först. |
 | Rutan *"Android Build Support saknas"* | Stäng Unity, Unity Hub → *Installs* → ⚙ vid 6000.3.8f1 → *Add modules* → kryssa i *Android Build Support*. |
 | Telefonen syns inte under *Run Device* | Kontrollera USB-felsökning, byt kabel (vissa kablar kan bara ladda) och godkänn datorn på telefonen. På Windows: installera tillverkarens USB-drivrutin. |
+| Appen visar fel tittskåp, eller två tittskåp syns | Bara ett objekt med taggen *Diorama* får vara ikryssat i *Hierarchy*. Kryssa ur de andra. |
+| *BTH → Dela mitt tittskåp* säger att det finns flera tittskåp | Kryssa ur alla tittskåp utom det du vill dela. |
+| Rosa (magenta) material efter import | Tittskåpet använder något som inte följde med, t.ex. ett paket som avsändaren installerat via *Package Manager*. Be avsändaren berätta vilket paket, och installera samma paket. |
 | **Mac:** projektet är väldigt långsamt eller filer saknas | Flytta projektet ut från iCloud Drive / Skrivbordet till en vanlig mapp i hemmappen. |
