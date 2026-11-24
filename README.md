@@ -38,7 +38,7 @@ Mallen fungerar likadant på **Windows** och **Mac**.
 2. I *Hierarchy* finns två delar:
    - **Diorama** – här bygger du. Lägg dina modeller under **Diorama → Environment** och dina ljus under **Diorama → Lights**.
    - **AR-system** – sköter AR-kameran och placeringen. **Rör inte detta.**
-3. Kartongen (**CardboardBox**) visar hur stort tittskåpet är. Modellerna är skalade till `0.1`, så bygg i samma skala som kuberna som redan ligger där.
+3. Kartongen (**CardboardBox**) visar hur stort tittskåpet är. Modellen är nedskalad, så bygg i samma skala som kuberna som redan ligger där.
 4. **Ljus:** använd prefab-ljusen i `Assets/Diorama/Prefabs/Lights` (*DioramaPointlight* och *DioramaSpotlight*). Ändra färg, styrka, räckvidd och effekt (blinka, pulsera, fladdra) i komponenten **Diorama Light** – inte i Light-komponenten.
 
 ## 4. Testa i AR på telefonen
