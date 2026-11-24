@@ -43,7 +43,7 @@ Mallen fungerar likadant på **Windows** och **Mac**.
 
 ## 4. Testa i AR på telefonen
 
-1. Koppla in telefonen med USB och tillåt USB-felsökning på telefonen.
+1. Koppla in telefonen med USB och **tillåt USB-felsökning** på telefonen.
 2. **File → Build Profiles** → kontrollera att **Android** är aktiv (annars: **BTH → Byt plattform till Android**).
 3. Välj din telefon under *Run Device* och klicka **Build And Run**.
 4. Rikta kameran mot en planyta som en vägg ellet ett bord, vänta tills pilen syns, och tryck för att placera tittskåpet.
