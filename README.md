@@ -8,7 +8,7 @@ Mallen fungerar likadant på **Windows** och **Mac**.
 ## 1. Innan workshopen (gör detta hemma – det tar tid)
 
 1. Installera **[Unity Hub](https://unity.com/download)** och logga in med ett (gratis) Unity-konto.
-2. Installera Unity-versionen **6000.3.8f1** via Unity Hub → *Installs* → *Install Editor* → *Archive* (eller länken [unity.com/releases/editor/archive](https://unity.com/releases/editor/archive)).
+2. Installera Unity-versionen **6000.3.8f1** via Unity Hub → *Installs* → *Install Editor* → *Archive* (eller länken [unity.com/releases/editor/archive](https://unity.com/releases/editor/archive)). Det fungerar säkert också med nyare versioner av Unity, men för att slippa krångel är det säkrast att utgå från denna version.
    - Kryssa i modulen **Android Build Support** (med *OpenJDK* och *Android SDK & NDK Tools*).
    - **Mac:** välj versionen för **Apple silicon** om din Mac har en M1/M2/M3/M4-processor (Apple-menyn → *Om den här datorn*). Äldre Macar med Intel-processor tar *Intel*-versionen.
 3. Har du en Android-telefon? Kolla att den finns i [listan över ARCore-telefoner](https://developers.google.com/ar/devices) och slå på **Utvecklaralternativ → USB-felsökning**.
@@ -76,8 +76,8 @@ Allt som ligger under **Diorama** följer med: modeller, material, texturer, lju
 | Unity frågar om *Safe Mode* när projektet öppnas | Du har troligen fel Unity-version. Använd **6000.3.8f1**. |
 | Konstiga fel om sökvägar eller filer som saknas | Flytta projektet till en kort sökväg utan å/ä/ö/mellanslag och packa upp ZIP-filen först. |
 | Rutan *"Android Build Support saknas"* | Stäng Unity, Unity Hub → *Installs* → ⚙ vid 6000.3.8f1 → *Add modules* → kryssa i *Android Build Support*. |
-| Telefonen syns inte under *Run Device* | Kontrollera USB-felsökning, byt kabel (vissa kablar kan bara ladda) och godkänn datorn på telefonen. På Windows: installera tillverkarens USB-drivrutin. |
-| Appen visar fel tittskåp, eller två tittskåp syns | Bara ett objekt med taggen *Diorama* får vara ikryssat i *Hierarchy*. Kryssa ur de andra. |
-| *BTH → Dela mitt tittskåp* säger att det finns flera tittskåp | Kryssa ur alla tittskåp utom det du vill dela. |
+| Telefonen syns inte under *Run Device* | Kontrollera USB-felsökning, byt kabel (vissa kablar kan bara ladda) och godkänn datorn på telefonen. Eventuellt på Windows: installera tillverkarens USB-drivrutin. |
+| Appen visar fel tittskåp, eller två tittskåp syns | Bara ett objekt med taggen *Diorama* får vara ikryssat i *Hierarchy*. Markera och kryssa ur de andra via *Inspector*-fönstret till höger. |
+| *BTH → Dela mitt tittskåp* säger att det finns flera tittskåp | Kryssa ur alla tittskåp utom det du vill dela via *Inspector*-fönstret. |
 | Rosa (magenta) material efter import | Tittskåpet använder något som inte följde med, t.ex. ett paket som avsändaren installerat via *Package Manager*. Be avsändaren berätta vilket paket, och installera samma paket. |
 | **Mac:** projektet är väldigt långsamt eller filer saknas | Flytta projektet ut från iCloud Drive / Skrivbordet till en vanlig mapp i hemmappen. |
