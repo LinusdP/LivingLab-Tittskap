@@ -12,7 +12,7 @@ Mallen fungerar likadant på **Windows** och **Mac**.
    - Kryssa i modulen **Android Build Support** (med *OpenJDK* och *Android SDK & NDK Tools*).
    - **Mac:** välj versionen för **Apple silicon** om din Mac har en M1/M2/M3/M4-processor (Apple-menyn → *Om den här datorn*). Äldre Macar med Intel-processor tar *Intel*-versionen.
 3. Har du en Android-telefon? Kolla att den finns i [listan över ARCore-telefoner](https://developers.google.com/ar/devices) och slå på **Utvecklaralternativ → USB-felsökning**.
-   - **Windows:** vissa telefoner (t.ex. Samsung) behöver tillverkarens USB-drivrutin för att datorn ska hitta dem.
+   - **Windows:** vissa telefoner (t.ex. Samsung) kan behöva tillverkarens USB-drivrutin för att datorn ska hitta dem.
    - **Mac:** inga drivrutiner behövs.
 
 ## 2. Ladda ner projektet
@@ -23,12 +23,12 @@ Mallen fungerar likadant på **Windows** och **Mac**.
    - **Windows:** högerklicka → *Extrahera alla*. Öppna **inte** projektet direkt inifrån ZIP-filen.
    - **Mac:** dubbelklicka på ZIP-filen (Safari packar ofta upp den automatiskt i *Hämtade filer*).
 2. Lägg mappen på en **kort sökväg utan å, ä, ö eller mellanslag**:
-   - **Windows:** t.ex. `C:\Unity\Tittskap`
+   - **Windows:** t.ex. `C:\Unity\Tittskap` (inte i din OneDrive-mapp)
    - **Mac:** t.ex. `Unity/Tittskap` i din hemmapp (inte på skrivbordet eller i iCloud Drive)
 3. Unity Hub → *Projects* → **Add → Add project from disk** → välj mappen (den som innehåller `Assets`).
 4. Öppna projektet. Första gången tar det några minuter medan Unity importerar allt.
 5. Unity frågar **"Byt till Android?"** → klicka **Byt nu**. Det tar också några minuter.
-   (Klickade du *Inte nu*? Använd menyn **BTH → Byt plattform till Android** när du vill.)
+   (Klickade du *Inte nu*? Använd senare menyn **BTH → Byt plattform till Android** när du vill.)
 
 > Kan du Git? Då går det lika bra med `git clone <adressen till det här repot>`.
 
@@ -46,7 +46,7 @@ Mallen fungerar likadant på **Windows** och **Mac**.
 1. Koppla in telefonen med USB och tillåt USB-felsökning på telefonen.
 2. **File → Build Profiles** → kontrollera att **Android** är aktiv (annars: **BTH → Byt plattform till Android**).
 3. Välj din telefon under *Run Device* och klicka **Build And Run**.
-4. Rikta kameran mot ett bord eller golv, vänta tills pilen syns, och tryck för att placera tittskåpet.
+4. Rikta kameran mot en planyta som en vägg ellet ett bord, vänta tills pilen syns, och tryck för att placera tittskåpet.
 
 ## 5. Lämna in
 
