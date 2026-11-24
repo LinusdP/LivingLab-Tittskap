@@ -46,7 +46,7 @@ Mallen fungerar likadant på **Windows** och **Mac**.
 1. Koppla in telefonen med USB och **tillåt USB-felsökning** på telefonen.
 2. **File → Build Profiles** → kontrollera att **Android** är aktiv (annars: **BTH → Byt plattform till Android**).
 3. Välj din telefon under *Run Device* och klicka **Build And Run**.
-4. Rikta kameran mot en plan yta som en vägg ellet ett bord, vänta tills pilen syns, och tryck för att placera tittskåpet.
+4. Rikta kameran mot en plan yta som en vägg ellet ett bord, vänta tills pilen syns, och tryck på skärmen för att placera tittskåpet.
 
 ## 5. Lämna in
 
